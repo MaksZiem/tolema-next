@@ -9,7 +9,7 @@ import { COMPANY } from "@/lib/site";
 const navLinks = [
   { href: "/", label: "Strona główna" },
   { href: "/oferta", label: "Oferta" },
-  { href: "/jak-przebiega-wycena", label: "Proces wyceny" },
+  { href: "/jak-przebiega-wycena", label: "Jak przebiega wycena" },
   { href: "/kontakt", label: "Kontakt" },
 ];
 

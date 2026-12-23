@@ -3,19 +3,17 @@ import OfferContent from "@/components/sections/OfferContent";
 import { SITE_URL, OPEN_GRAPH_BASE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Oferta wycen | TOLEMA – Rzeczoznawca majątkowy",
+  title: "Wycena nieruchomości, maszyn i firm – Grójec | TOLEMA",
   description:
-    "Kompleksowa oferta wycen: nieruchomości, gruntów, domów, mieszkań, budynków, maszyn budowlanych i rolniczych, środków technicznych, przedsiębiorstw, biznesu, kosztorysów i szkód. Profesjonalne operaty szacunkowe i kosztorysy.",
+    "TOLEMA z Grójca: operaty szacunkowe mieszkań, domów, działek i gospodarstw, wyceny maszyn i firm, służebności, kosztorysy szkód.",
   keywords:
     "wycena nieruchomości, wycena mieszkania, wycena domu, wycena działki, wycena gruntu, wycena budynku, wycena maszyn, wycena środków technicznych, rzeczoznawca majątkowy, wycena przedsiębiorstwa, wycena biznesu, kosztorys budowlany, wycena szkód, wycena służebności, wycena użytkowania wieczystego",
   alternates: {
     canonical: `${SITE_URL}/oferta`,
   },
+  // og:title and og:description are filled in by Next from title and description.
   openGraph: {
     ...OPEN_GRAPH_BASE,
-    title: "Oferta wycen | TOLEMA – Rzeczoznawca majątkowy",
-    description:
-      "Wycena nieruchomości, maszyn, przedsiębiorstw i szkód. Profesjonalne operaty szacunkowe i kosztorysy.",
     url: `${SITE_URL}/oferta`,
   },
 };

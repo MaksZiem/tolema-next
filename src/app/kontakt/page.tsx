@@ -1,22 +1,19 @@
 import type { Metadata } from "next";
 import ContactContent from "@/components/sections/ContactContent";
 import { faqs } from "@/data/faq";
-import { SITE_URL, OPEN_GRAPH_BASE } from "@/lib/site";
+import { SITE_URL, COMPANY, OPEN_GRAPH_BASE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Kontakt | TOLEMA – Rzeczoznawca majątkowy",
-  description:
-    "Skontaktuj się w sprawie wyceny nieruchomości, maszyn, przedsiębiorstwa lub kosztorysu. Formularz kontaktowy, telefon, e-mail oraz adres biura w Grójcu.",
+  title: "Kontakt – rzeczoznawca majątkowy Grójec | TOLEMA",
+  description: `Zamów wycenę w ${COMPANY.name} Telefon ${COMPANY.phone}, e-mail i formularz. Biuro: ${COMPANY.street}, ${COMPANY.city}. Odpowiadamy w 24 h.`,
   keywords:
     "kontakt rzeczoznawca majątkowy, wycena nieruchomości kontakt, rzeczoznawca Grójec, zamów wycenę, formularz kontaktowy wycena",
   alternates: {
     canonical: `${SITE_URL}/kontakt`,
   },
+  // og:title and og:description are filled in by Next from title and description.
   openGraph: {
     ...OPEN_GRAPH_BASE,
-    title: "Kontakt | TOLEMA – Rzeczoznawca majątkowy",
-    description:
-      "Napisz w sprawie wyceny nieruchomości, maszyn lub przedsiębiorstwa - odpowiadamy w ciągu 24 godzin.",
     url: `${SITE_URL}/kontakt`,
   },
 };

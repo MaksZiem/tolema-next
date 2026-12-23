@@ -122,8 +122,17 @@ export default function ProcessContent() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3 }}
           >
-            9 etapów <span className="font-semibold">rzetelnej wyceny</span>
+            Jak przebiega <span className="font-semibold">wycena nieruchomości</span>
           </motion.h1>
+
+          <motion.p
+            className="mt-4 text-xl font-light text-black/80 md:text-2xl"
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.35 }}
+          >
+            9 etapów <span className="font-semibold">rzetelnej wyceny</span>
+          </motion.p>
 
           <motion.p
             className="mt-6 max-w-xl text-lg font-light leading-relaxed text-black/65"

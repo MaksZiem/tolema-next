@@ -475,7 +475,7 @@ export default function OfferContent() {
                 animate={{ y: 0 }}
                 transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1], delay: 0.5 }}
               >
-                Kompleksowe
+                Wycena{" "}
               </motion.div>
             </motion.div>
 
@@ -492,7 +492,7 @@ export default function OfferContent() {
                 animate={{ y: 0 }}
                 transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1], delay: 0.65 }}
               >
-                wyceny
+                nieruchomości,{" "}
               </motion.div>
             </motion.div>
 
@@ -509,7 +509,7 @@ export default function OfferContent() {
                 animate={{ y: 0 }}
                 transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1], delay: 0.8 }}
               >
-                i kosztorysy
+                maszyn i&nbsp;przedsiębiorstw
               </motion.div>
             </motion.div>
           </h1>

@@ -4,20 +4,17 @@ import { processSteps } from "@/data/processSteps";
 import { SITE_URL, OPEN_GRAPH_BASE } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Jak przebiega wycena nieruchomości – proces krok po kroku | TOLEMA",
+  title: "Jak przebiega wycena nieruchomości krok po kroku | TOLEMA",
   description:
-    "Poznaj pełny proces wyceny nieruchomości: od zlecenia i zebrania dokumentacji, przez oględziny i analizę rynku, aż po sporządzenie operatu szacunkowego. 9 etapów wyjaśnionych przez rzeczoznawcę majątkowego.",
+    "Od zlecenia, przez oględziny i analizę rynku, po operat szacunkowy. Zobacz, jak krok po kroku przebiega wycena nieruchomości w TOLEMA.",
   keywords:
     "jak przebiega wycena nieruchomości, proces wyceny nieruchomości, etapy wyceny nieruchomości, operat szacunkowy, rzeczoznawca majątkowy, wycena krok po kroku, metody wyceny nieruchomości",
   alternates: {
     canonical: `${SITE_URL}/jak-przebiega-wycena`,
   },
+  // og:title and og:description are filled in by Next from title and description.
   openGraph: {
     ...OPEN_GRAPH_BASE,
-    title:
-      "Jak przebiega wycena nieruchomości – proces krok po kroku | TOLEMA",
-    description:
-      "9 etapów wyceny nieruchomości - od zlecenia po operat szacunkowy. Sprawdź, jak pracuje rzeczoznawca majątkowy.",
     url: `${SITE_URL}/jak-przebiega-wycena`,
   },
 };

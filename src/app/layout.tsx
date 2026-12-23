@@ -16,8 +16,7 @@ export const metadata: Metadata = {
     default: "TOLEMA nieruchomości | Rzeczoznawca majątkowy Grójec",
     template: "%s",
   },
-  description:
-    "Profesjonalne wyceny nieruchomości, maszyn i przedsiębiorstw. Rzeczoznawca majątkowy z Grójca - wiedza, praktyka i najwyższe standardy.",
+  description: `${COMPANY.name} z Grójca: wyceny nieruchomości, maszyn i przedsiębiorstw. Wiedza, praktyka i najwyższe standardy.`,
   keywords:
     "rzeczoznawca majątkowy, wycena nieruchomości, rzeczoznawca Grójec, operat szacunkowy, wycena maszyn, wycena przedsiębiorstwa",
   authors: [{ name: SITE_NAME }],
