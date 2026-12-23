@@ -4,7 +4,24 @@ ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
+
+  # Folder bez ukosnika na koncu (np. /offer) -> od razu https://tolema.pl/offer/.
+  # Bez tej reguly ukosnik dopisuje sam Apache, ale na http, bo SSL konczy sie przed nim.
+  # Stoi pierwsza, wiec https, http i www dostaja jedno przekierowanie zamiast 2-3 (seo.md, punkt 2.3).
+  # Petli nie ma: adres po przekierowaniu konczy sie na "/", wiec drugi warunek juz nie przejdzie.
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_URI} !/$
+  RewriteRule ^ https://tolema.pl%{REQUEST_URI}/ [R=301,L]
+
   RewriteCond %{HTTP_HOST} ^www\.tolema\.pl$ [NC]
+  RewriteRule ^ https://tolema.pl%{REQUEST_URI} [R=301,L]
+
+  # http -> https. home.pl konczy SSL przed Apache, ale ustawia HTTPS=on przy wejsciu przez https.
+  # Sprawdzone testem 23.12.2026: %{HTTPS} i %{ENV:HTTPS} odrozniaja http od https, %{SERVER_PORT} nie.
+  # Oba warunki naraz: jesli ktorakolwiek zmienna powie "on", nie ma przekierowania, wiec nie ma petli.
+  # NIE uzywac %{HTTP:X-Forwarded-Proto} - home.pl go nie wysyla, to daje petle (awaria 28.10.2026).
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{ENV:HTTPS} !=on
   RewriteRule ^ https://tolema.pl%{REQUEST_URI} [R=301,L]
 </IfModule>
 
