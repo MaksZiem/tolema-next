@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Footer from "@/components/layout/Footer";
 import CookieSettingsButton from "@/components/consent/CookieSettingsButton";
-import { COMPANY, SITE_URL } from "@/lib/site";
+import { COMPANY, SITE_URL, OPEN_GRAPH_BASE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Polityka prywatności | TOLEMA – Rzeczoznawca majątkowy",
@@ -9,6 +9,10 @@ export const metadata: Metadata = {
     "Informacje o przetwarzaniu danych osobowych i plikach cookies na stronie TOLEMA nieruchomości.",
   alternates: {
     canonical: `${SITE_URL}/polityka-prywatnosci`,
+  },
+  openGraph: {
+    ...OPEN_GRAPH_BASE,
+    url: `${SITE_URL}/polityka-prywatnosci`,
   },
   robots: {
     index: true,

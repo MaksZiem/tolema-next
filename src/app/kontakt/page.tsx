@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import ContactContent from "@/components/sections/ContactContent";
 import { faqs } from "@/data/faq";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, OPEN_GRAPH_BASE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Kontakt | TOLEMA – Rzeczoznawca majątkowy",
@@ -13,11 +13,10 @@ export const metadata: Metadata = {
     canonical: `${SITE_URL}/kontakt`,
   },
   openGraph: {
+    ...OPEN_GRAPH_BASE,
     title: "Kontakt | TOLEMA – Rzeczoznawca majątkowy",
     description:
       "Napisz w sprawie wyceny nieruchomości, maszyn lub przedsiębiorstwa - odpowiadamy w ciągu 24 godzin.",
-    type: "website",
-    locale: "pl_PL",
     url: `${SITE_URL}/kontakt`,
   },
 };

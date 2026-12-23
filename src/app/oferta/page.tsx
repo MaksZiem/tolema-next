@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import OfferContent from "@/components/sections/OfferContent";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, OPEN_GRAPH_BASE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Oferta wycen | TOLEMA – Rzeczoznawca majątkowy",
@@ -12,11 +12,10 @@ export const metadata: Metadata = {
     canonical: `${SITE_URL}/oferta`,
   },
   openGraph: {
+    ...OPEN_GRAPH_BASE,
     title: "Oferta wycen | TOLEMA – Rzeczoznawca majątkowy",
     description:
       "Wycena nieruchomości, maszyn, przedsiębiorstw i szkód. Profesjonalne operaty szacunkowe i kosztorysy.",
-    type: "website",
-    locale: "pl_PL",
     url: `${SITE_URL}/oferta`,
   },
 };

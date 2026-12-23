@@ -1,5 +1,26 @@
+import type { Metadata } from "next";
+
 export const SITE_URL = "https://tolema.pl";
 export const SITE_NAME = "TOLEMA nieruchomości";
+
+// Wspólna baza `openGraph` (podgląd linku na Facebooku, WhatsAppie, Messengerze).
+// Next łączy metadane płytko: własne `openGraph` strony zastępuje całe `openGraph` z layoutu,
+// razem z obrazkiem. Dlatego każde `openGraph` zaczyna się od `...OPEN_GRAPH_BASE`.
+// Obrazek: public/opengraph-image.png (1200×630). Przy zmianie obrazka zmień też nazwę pliku,
+// bo .htaccess każe przeglądarkom trzymać pliki PNG przez rok.
+export const OPEN_GRAPH_BASE = {
+  siteName: SITE_NAME,
+  locale: "pl_PL",
+  type: "website",
+  images: [
+    {
+      url: "/opengraph-image.png",
+      width: 1200,
+      height: 630,
+      alt: "TOLEMA nieruchomości - rzeczoznawca majątkowy w Grójcu. Wyceny nieruchomości, maszyn i przedsiębiorstw",
+    },
+  ],
+} satisfies NonNullable<Metadata["openGraph"]>;
 
 // Dane spółki - wymagane na stronie (art. 206 KSH, art. 5 UŚUDE) i w polityce prywatności.
 export const COMPANY = {

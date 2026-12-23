@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import ProcessContent from "@/components/sections/ProcessContent";
 import { processSteps } from "@/data/processSteps";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, OPEN_GRAPH_BASE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Jak przebiega wycena nieruchomości – proces krok po kroku | TOLEMA",
@@ -13,12 +13,11 @@ export const metadata: Metadata = {
     canonical: `${SITE_URL}/jak-przebiega-wycena`,
   },
   openGraph: {
+    ...OPEN_GRAPH_BASE,
     title:
       "Jak przebiega wycena nieruchomości – proces krok po kroku | TOLEMA",
     description:
       "9 etapów wyceny nieruchomości - od zlecenia po operat szacunkowy. Sprawdź, jak pracuje rzeczoznawca majątkowy.",
-    type: "website",
-    locale: "pl_PL",
     url: `${SITE_URL}/jak-przebiega-wycena`,
   },
 };

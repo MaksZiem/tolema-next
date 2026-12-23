@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import HomeContent from "@/components/sections/HomeContent";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, OPEN_GRAPH_BASE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "TOLEMA nieruchomości | Rzeczoznawca majątkowy Grójec",
@@ -12,10 +12,10 @@ export const metadata: Metadata = {
     canonical: SITE_URL,
   },
   openGraph: {
+    ...OPEN_GRAPH_BASE,
     title: "TOLEMA nieruchomości | Rzeczoznawca majątkowy Grójec",
     description:
       "Wiedza, praktyka i najwyższe standardy w wycenie nieruchomości, maszyn i przedsiębiorstw.",
-    type: "website",
     url: SITE_URL,
   },
 };

@@ -3,7 +3,7 @@ import { Hanken_Grotesk } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/navigation/Navbar";
 import CookieConsent from "@/components/consent/CookieConsent";
-import { SITE_URL, SITE_NAME, COMPANY } from "@/lib/site";
+import { SITE_URL, SITE_NAME, COMPANY, OPEN_GRAPH_BASE } from "@/lib/site";
 
 const hanken = Hanken_Grotesk({
   variable: "--font-hanken",
@@ -22,9 +22,7 @@ export const metadata: Metadata = {
     "rzeczoznawca majątkowy, wycena nieruchomości, rzeczoznawca Grójec, operat szacunkowy, wycena maszyn, wycena przedsiębiorstwa",
   authors: [{ name: SITE_NAME }],
   openGraph: {
-    siteName: SITE_NAME,
-    locale: "pl_PL",
-    type: "website",
+    ...OPEN_GRAPH_BASE,
     url: SITE_URL,
   },
   twitter: {
