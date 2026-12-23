@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   keywords:
     "wycena nieruchomości, wycena mieszkania, wycena domu, wycena działki, wycena gruntu, wycena budynku, wycena maszyn, wycena środków technicznych, rzeczoznawca majątkowy, wycena przedsiębiorstwa, wycena biznesu, kosztorys budowlany, wycena szkód, wycena służebności, wycena użytkowania wieczystego",
   alternates: {
-    canonical: `${SITE_URL}/offer`,
+    canonical: `${SITE_URL}/oferta`,
   },
   openGraph: {
     title: "Oferta wycen | TOLEMA – Rzeczoznawca majątkowy",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
       "Wycena nieruchomości, maszyn, przedsiębiorstw i szkód. Profesjonalne operaty szacunkowe i kosztorysy.",
     type: "website",
     locale: "pl_PL",
-    url: `${SITE_URL}/offer`,
+    url: `${SITE_URL}/oferta`,
   },
 };
 

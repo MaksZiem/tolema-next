@@ -7,7 +7,7 @@ export default function PricingButton({
 }) {
   return (
     <div className="mt-8 flex justify-center">
-      <ActionButton href="/offer" variant={variant}>
+      <ActionButton href="/oferta" variant={variant}>
         Sprawdź ofertę
       </ActionButton>
     </div>

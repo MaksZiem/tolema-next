@@ -26,8 +26,14 @@ ErrorDocument 404 /404.html
 </IfModule>
 
 <IfModule mod_alias.c>
-  RedirectMatch 301 ^/kontakt/?$ https://tolema.pl/contact/
-  RedirectMatch 301 ^/(oferta|cennik|biegli-sadowi)/?$ https://tolema.pl/offer/
+  # Angielskie adresy (28.10-23.12.2026) -> polskie (seo.md, punkt 2.4).
+  RedirectMatch 301 ^/offer/?$ https://tolema.pl/oferta/
+  RedirectMatch 301 ^/process/?$ https://tolema.pl/jak-przebiega-wycena/
+  RedirectMatch 301 ^/contact/?$ https://tolema.pl/kontakt/
+
+  # Stare adresy WordPressa. /kontakt/ i /oferta/ sa znowu prawdziwymi stronami, wiec ich tu nie ma.
+  # Gdy powstanie podstrona (np. /cennik/), usun jej adres z tych regul (seo.md, punkt 3.3).
+  RedirectMatch 301 ^/(cennik|biegli-sadowi)/?$ https://tolema.pl/oferta/
   RedirectMatch 301 ^/polityka-cookies/?$ https://tolema.pl/polityka-prywatnosci/
   RedirectMatch 301 ^/(o-nas|wykonane-wyceny|aktualnosci|nowa-strona-www|zmiany-w-uzytkowaniu-wieczystym-uchwalone|piekarnia-z-czescia-handlowa|sortownia-owocow|koparko-ladowarka-jcb-4cx-z-osprzetem)/?$ https://tolema.pl/
   RedirectMatch 301 ^/(category|author|project|projects|tag)/.*$ https://tolema.pl/

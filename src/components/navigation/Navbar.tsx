@@ -8,9 +8,9 @@ import { COMPANY } from "@/lib/site";
 
 const navLinks = [
   { href: "/", label: "Strona główna" },
-  { href: "/offer", label: "Oferta" },
-  { href: "/process", label: "Proces wyceny" },
-  { href: "/contact", label: "Kontakt" },
+  { href: "/oferta", label: "Oferta" },
+  { href: "/jak-przebiega-wycena", label: "Proces wyceny" },
+  { href: "/kontakt", label: "Kontakt" },
 ];
 
 export default function Navbar() {

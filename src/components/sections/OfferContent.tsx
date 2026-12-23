@@ -600,7 +600,7 @@ export default function OfferContent() {
             transition={{ duration: 0.7, delay: 0.3 }}
             viewport={{ once: true }}
           >
-            <ActionButton href="/contact" variant="reverse" className="mt-10">
+            <ActionButton href="/kontakt" variant="reverse" className="mt-10">
               Kontakt
             </ActionButton>
           </motion.div>

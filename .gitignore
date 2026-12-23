@@ -37,3 +37,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# notatki lokalne (plan SEO, instrukcja wgrywania) - zostaja tylko na komputerze
+/seo.md
+/deploy.md

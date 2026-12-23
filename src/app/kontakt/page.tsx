@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   keywords:
     "kontakt rzeczoznawca majątkowy, wycena nieruchomości kontakt, rzeczoznawca Grójec, zamów wycenę, formularz kontaktowy wycena",
   alternates: {
-    canonical: `${SITE_URL}/contact`,
+    canonical: `${SITE_URL}/kontakt`,
   },
   openGraph: {
     title: "Kontakt | TOLEMA – Rzeczoznawca majątkowy",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
       "Napisz w sprawie wyceny nieruchomości, maszyn lub przedsiębiorstwa - odpowiadamy w ciągu 24 godzin.",
     type: "website",
     locale: "pl_PL",
-    url: `${SITE_URL}/contact`,
+    url: `${SITE_URL}/kontakt`,
   },
 };
 

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   keywords:
     "jak przebiega wycena nieruchomości, proces wyceny nieruchomości, etapy wyceny nieruchomości, operat szacunkowy, rzeczoznawca majątkowy, wycena krok po kroku, metody wyceny nieruchomości",
   alternates: {
-    canonical: `${SITE_URL}/process`,
+    canonical: `${SITE_URL}/jak-przebiega-wycena`,
   },
   openGraph: {
     title:
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
       "9 etapów wyceny nieruchomości - od zlecenia po operat szacunkowy. Sprawdź, jak pracuje rzeczoznawca majątkowy.",
     type: "website",
     locale: "pl_PL",
-    url: `${SITE_URL}/process`,
+    url: `${SITE_URL}/jak-przebiega-wycena`,
   },
 };
 
