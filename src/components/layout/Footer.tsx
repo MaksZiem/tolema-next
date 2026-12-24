@@ -1,7 +1,6 @@
 import Link from "next/link";
 import CookieSettingsButton from "@/components/consent/CookieSettingsButton";
 import { COMPANY } from "@/lib/site";
-import { services, serviceHref } from "@/data/services";
 
 const contactItems = [
   {
@@ -73,29 +72,6 @@ const Footer = () => {
           </a>
         </div>
 
-        {/* Linki do podstron usług na każdej stronie, żeby Google trafił do każdej z nich (seo.md, 3.2). */}
-        <nav aria-label="Oferta" className="mt-12 border-t border-white/10 pt-8">
-          <p className="text-xs font-medium uppercase tracking-[0.3em] text-[#D4B876]">Oferta</p>
-          <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-3 text-base font-light text-white/80">
-            {services.map((s) => (
-              <li key={s.slug}>
-                <Link href={serviceHref(s.slug)} className="transition-colors duration-300 hover:text-[#D4B876]">
-                  {s.label}
-                </Link>
-              </li>
-            ))}
-            <li>
-              <Link href="/oferta" className="transition-colors duration-300 hover:text-[#D4B876]">
-                Cała oferta
-              </Link>
-            </li>
-            <li>
-              <Link href="/jak-przebiega-wycena" className="transition-colors duration-300 hover:text-[#D4B876]">
-                Jak przebiega wycena
-              </Link>
-            </li>
-          </ul>
-        </nav>
       </div>
 
       <div className="flex flex-col items-center justify-between gap-3 border-t border-white/10 bg-black px-8 py-5 text-white md:flex-row md:px-16 lg:px-24">

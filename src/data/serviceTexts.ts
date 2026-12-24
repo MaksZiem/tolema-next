@@ -126,6 +126,7 @@ export const serviceTexts: Record<ServiceSlug, ServiceText> = {
       "sluzebnosc-przesylu",
       "operat-szacunkowy-do-kredytu",
       "wycena-do-spadku-i-darowizny",
+      "wycena-dla-urzedu",
     ],
   },
   "wycena-gospodarstwa-rolnego-i-sadu": {
@@ -513,7 +514,12 @@ export const serviceTexts: Record<ServiceSlug, ServiceText> = {
           "Zwykle osoba, która ubiega się o kredyt. Zasady zależą od banku: niektóre banki same zlecają wycenę i doliczają jej koszt do opłat kredytowych.",
       },
     ],
-    related: ["wycena-mieszkania", "wycena-domu", "wycena-dzialki"],
+    related: [
+      "wycena-mieszkania",
+      "wycena-domu",
+      "wycena-dzialki",
+      "wycena-nieruchomosci-komercyjnych",
+    ],
   },
   "wycena-do-spadku-i-darowizny": {
     title: "Wycena do spadku i darowizny – Grójec | TOLEMA",
@@ -710,6 +716,7 @@ export const serviceTexts: Record<ServiceSlug, ServiceText> = {
     ],
     related: [
       "wycena-gospodarstwa-rolnego-i-sadu",
+      "wycena-przedsiebiorstwa",
       "wycena-do-podzialu-majatku",
       "kosztorysy-i-szkody",
     ],
@@ -898,7 +905,7 @@ export const serviceTexts: Record<ServiceSlug, ServiceText> = {
           "Nie. Operat określa wysokość wynagrodzenia. To, czy roszczenie przysługuje, np. gdy przedsiębiorstwo powołuje się na zasiedzenie służebności, jest kwestią prawną, którą rozstrzyga sąd.",
       },
     ],
-    related: ["wycena-dzialki", "wycena-gospodarstwa-rolnego-i-sadu"],
+    related: ["wycena-dzialki", "wycena-gospodarstwa-rolnego-i-sadu", "wycena-dla-urzedu"],
   },
   "wycena-do-podzialu-majatku": {
     title: "Wycena do podziału majątku – Grójec | TOLEMA",
@@ -986,7 +993,297 @@ export const serviceTexts: Record<ServiceSlug, ServiceText> = {
       "wycena-domu",
       "wycena-mieszkania",
       "wycena-do-spadku-i-darowizny",
+      "wycena-przedsiebiorstwa",
+    ],
+  },
+  "wycena-nieruchomosci-komercyjnych": {
+    title: "Wycena nieruchomości komercyjnych – Grójec | TOLEMA",
+    description:
+      "TOLEMA z Grójca wycenia lokale użytkowe, biura, hale, magazyny, obiekty przemysłowe i specjalistyczne, a także czynsz najmu i dzierżawy.",
+    keywords:
+      "wycena nieruchomości komercyjnych, wycena lokalu użytkowego, wycena hali, wycena magazynu, wycena budynku biurowego, wycena nieruchomości przemysłowej, wycena hotelu, wycena czynszu najmu, wycena dzierżawy, operat szacunkowy lokalu użytkowego",
+    h1: "Wycena nieruchomości",
+    h1Strong: "komercyjnych",
+    lead: "Sporządzamy operaty szacunkowe lokali użytkowych, biur, hal, magazynów, obiektów przemysłowych i nieruchomości specjalistycznych, takich jak hotele, restauracje czy stacje paliw. Wśród naszych uprawnień są uprawnienia CCIM Institute z Chicago do szacowania nieruchomości komercyjnych, nr 23496.",
+    serviceType: "Wycena nieruchomości komercyjnych",
+    sections: [
+      {
+        heading: "Kiedy potrzebna jest wycena",
+        list: [
+          "Sprzedaż, zakup i transakcje inwestycyjne",
+          "Kredyt pod zabezpieczenie nieruchomości komercyjnej",
+          "Aport nieruchomości do spółki",
+          "Ustalenie czynszu najmu albo dzierżawy",
+          "Ubezpieczenie budynków",
+          "Podział majątku, spadek i spory wspólników",
+          "Postępowania sądowe, egzekucyjne i administracyjne",
+        ],
+      },
+      {
+        heading: "Co wyceniamy",
+        list: [
+          "Lokale użytkowe: sklepy, biura, gabinety, lokale usługowe",
+          "Budynki biurowe",
+          "Hale produkcyjne i magazynowe",
+          "Nieruchomości przemysłowe i budynki fabryczne",
+          "Hotele, pensjonaty i restauracje",
+          "Stacje paliw",
+          "Obiekty sportowe i rekreacyjne",
+          "Obiekty publiczne i zabytki",
+        ],
+      },
+      {
+        heading: "Od czego zależy wartość",
+        list: [
+          "Lokalizacja i dojazd, także dla ciężarówek",
+          "Czynsze z umów najmu, okres umów i najemcy",
+          "Stopień wynajęcia",
+          "Stan techniczny i standard",
+          "Funkcjonalność, np. wysokość hali, rampy, parking",
+          "Koszty utrzymania",
+          "Plan miejscowy i możliwość rozbudowy",
+        ],
+      },
+      {
+        heading: "Jak wyceniamy nieruchomości komercyjne",
+        paragraphs: [
+          "Nieruchomości, które przynoszą dochód z najmu, wyceniamy najczęściej podejściem dochodowym. Ustalamy czynsz rynkowy i koszty utrzymania, a potem przeliczamy dochód na wartość nieruchomości.",
+          "Gdy na rynku są transakcje podobnych nieruchomości, stosujemy podejście porównawcze. Obiekty specjalistyczne, które rzadko zmieniają właściciela, wyceniamy zwykle podejściem kosztowym.",
+        ],
+      },
+      {
+        heading: "Wycena czynszu i dzierżawy",
+        paragraphs: [
+          "Określamy też rynkowy czynsz najmu i dzierżawy, np. przed zawarciem albo zmianą umowy, przy aktualizacji opłat albo w sporze z najemcą.",
+        ],
+      },
+      {
+        heading: "Jakie dokumenty przygotować",
+        paragraphs: ["Do wyceny przydadzą się:"],
+        list: [
+          "Numer księgi wieczystej",
+          "Wypis i wyrys z ewidencji gruntów i budynków",
+          "Dokumentacja techniczna i zestawienie powierzchni",
+          "Umowy najmu i zestawienie czynszów, jeśli nieruchomość jest wynajęta",
+          "Koszty utrzymania i podatek od nieruchomości",
+          "Wypis z miejscowego planu albo decyzja o warunkach zabudowy, jeśli jest",
+        ],
+      },
+      {
+        heading: "Ile kosztuje wycena nieruchomości komercyjnej",
+        paragraphs: [
+          "Cena zależy od rodzaju i wielkości nieruchomości, liczby najemców i celu wyceny. Dokładną cenę podajemy bezpłatnie po krótkiej rozmowie.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Czy wynajęty lokal jest wart tyle samo co pusty?",
+        answer:
+          "Nie zawsze. Przy wynajętej nieruchomości liczą się czynsze z umów i okres najmu. Przy pustej liczy się czynsz, który można uzyskać na rynku, i czas potrzebny na znalezienie najemcy.",
+      },
+      {
+        question: "Czy wyceniacie obiekty nietypowe, np. hotele albo stacje paliw?",
+        answer:
+          "Tak. Wyceniamy też nieruchomości, które wymagają wiedzy branżowej: hotele i pensjonaty, restauracje, stacje paliw, obiekty sportowe, budynki fabryczne i zabytki.",
+      },
+      {
+        question: "Czy operat lokalu użytkowego przyda się do kredytu?",
+        answer:
+          "Tak. Posiadamy uprawnienia do wycen dla potrzeb zabezpieczenia wierzytelności bankowych. Przed zleceniem warto zapytać w banku, czy przyjmie operat sporządzony przez nas.",
+      },
+    ],
+    related: [
+      "wycena-przedsiebiorstwa",
+      "operat-szacunkowy-do-kredytu",
       "wycena-maszyn-i-urzadzen",
     ],
+  },
+  "wycena-przedsiebiorstwa": {
+    title: "Wycena przedsiębiorstwa i udziałów – Grójec | TOLEMA",
+    description:
+      "TOLEMA z Grójca wycenia przedsiębiorstwa, udziały, działalności gospodarcze i wartości niematerialne: do sprzedaży, aportu, sukcesji i podziału majątku.",
+    keywords:
+      "wycena przedsiębiorstwa, wycena firmy, wycena spółki, wycena udziałów, wycena udziałów w spółce z o.o., wycena działalności gospodarczej, wycena przedsiębiorstwa do podziału majątku, wycena zorganizowanej części przedsiębiorstwa, wycena znaku towarowego",
+    h1: "Wycena przedsiębiorstwa",
+    h1Strong: "i udziałów",
+    lead: "Wyceniamy przedsiębiorstwa, spółki, udziały i akcje, jednoosobowe działalności gospodarcze oraz wartości niematerialne. Wyceny przygotowujemy na potrzeby transakcji, postępowań sądowych i rozliczeń podatkowych. Stosujemy podejścia dochodowe, majątkowe i porównawcze.",
+    serviceType: "Wycena przedsiębiorstw i udziałów",
+    sections: [
+      {
+        heading: "Kiedy potrzebna jest wycena",
+        list: [
+          "Sprzedaż albo zakup firmy, udziałów lub akcji",
+          "Przekazanie firmy następcy",
+          "Aport przedsiębiorstwa albo jego zorganizowanej części do spółki",
+          "Rozliczenie ze wspólnikiem, który odchodzi ze spółki",
+          "Spory wspólników",
+          "Podział majątku i spadek",
+          "Restrukturyzacja i likwidacja spółki",
+          "Rozliczenia podatkowe",
+        ],
+      },
+      {
+        heading: "Co wyceniamy",
+        list: [
+          "Przedsiębiorstwa i ich zorganizowane części",
+          "Jednoosobowe działalności gospodarcze",
+          "Udziały w spółkach z o.o. i akcje",
+          "Znaki towarowe i marki",
+          "Patenty i know-how",
+          "Strony internetowe, domeny i sklepy internetowe",
+        ],
+      },
+      {
+        heading: "Od czego zależy wartość firmy",
+        list: [
+          "Zyski i przepływy pieniężne oraz ich stabilność",
+          "Perspektywy branży i rynku",
+          "Majątek firmy: nieruchomości, maszyny, zapasy",
+          "Zadłużenie",
+          "Klienci, umowy i pozycja na rynku",
+          "Zależność firmy od właściciela",
+        ],
+      },
+      {
+        heading: "Jak wyceniamy przedsiębiorstwo",
+        paragraphs: [
+          "Podejście dochodowe opiera się na zyskach albo przepływach pieniężnych, jakie firma może przynosić w przyszłości. Podejście majątkowe ustala wartość składników majątku pomniejszoną o zobowiązania. Podejście porównawcze korzysta z cen, jakie płaci się za podobne firmy.",
+          "Metodę dobieramy do celu wyceny i sytuacji firmy. Często łączymy kilka podejść, żeby wynik był wiarygodny.",
+        ],
+      },
+      {
+        heading: "Majątek firmy w jednej firmie",
+        paragraphs: [
+          "Posiadamy uprawnienia do szacowania nieruchomości oraz ruchomości, maszyn i urządzeń. Nieruchomości i park maszynowy firmy możemy więc wycenić w ramach wyceny całego przedsiębiorstwa albo osobno.",
+        ],
+      },
+      {
+        heading: "Jakie dokumenty przygotować",
+        paragraphs: ["Do wyceny przydadzą się:"],
+        list: [
+          "Sprawozdania finansowe z ostatnich lat albo księga przychodów i rozchodów",
+          "Umowa spółki i odpis z KRS albo wpis do CEIDG",
+          "Wykaz środków trwałych",
+          "Numery ksiąg wieczystych nieruchomości firmy",
+          "Informacje o zadłużeniu i najważniejszych umowach",
+          "Plany i prognozy, jeśli są",
+        ],
+      },
+      {
+        heading: "Ile kosztuje wycena przedsiębiorstwa",
+        paragraphs: [
+          "Cena zależy od wielkości firmy, jej majątku i celu wyceny. Dokładną cenę podajemy bezpłatnie po krótkiej rozmowie.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Czy wartość firmy to suma wartości jej majątku?",
+        answer:
+          "Nie zawsze. Firma, która przynosi stabilne zyski, może być warta więcej niż jej maszyny i nieruchomości. Firma bez zysków bywa warta mniej. Dlatego metodę dobieramy do sytuacji firmy i celu wyceny.",
+      },
+      {
+        question: "Czy wyceniacie jednoosobową działalność gospodarczą?",
+        answer:
+          "Tak. Wyceniamy także jednoosobowe działalności gospodarcze, np. do podziału majątku albo przekazania firmy następcy.",
+      },
+      {
+        question: "Czy można wycenić samą markę albo sklep internetowy?",
+        answer:
+          "Tak. Wartości niematerialne, takie jak znak towarowy, marka, patent, know-how, strona internetowa czy sklep internetowy, wyceniamy także osobno, bez reszty przedsiębiorstwa.",
+      },
+    ],
+    related: [
+      "wycena-do-podzialu-majatku",
+      "wycena-nieruchomosci-komercyjnych",
+      "wycena-maszyn-i-urzadzen",
+    ],
+  },
+  "wycena-dla-urzedu": {
+    title: "Opłata adiacencka i wywłaszczenie – Grójec | TOLEMA",
+    description:
+      "TOLEMA z Grójca sporządza operaty do opłaty adiacenckiej, renty planistycznej, odszkodowań za grunt pod drogę i aktualizacji opłaty za użytkowanie wieczyste.",
+    keywords:
+      "operat do opłaty adiacenckiej, opłata adiacencka wycena, renta planistyczna wycena, odszkodowanie za grunt pod drogę, odszkodowanie za wywłaszczenie, wycena gruntu pod drogę, aktualizacja opłaty rocznej użytkowanie wieczyste, operat szacunkowy dla urzędu",
+    h1: "Wycena nieruchomości",
+    h1Strong: "dla urzędu",
+    lead: "Sporządzamy operaty szacunkowe do opłaty adiacenckiej, renty planistycznej, odszkodowań za grunt przejęty pod drogę i wywłaszczenie oraz do aktualizacji opłaty za użytkowanie wieczyste. Pracujemy dla właścicieli nieruchomości, a także dla samorządów i instytucji publicznych.",
+    serviceType: "Wycena nieruchomości w postępowaniach administracyjnych",
+    sections: [
+      {
+        heading: "Kiedy potrzebna jest wycena",
+        list: [
+          "Opłata adiacencka po budowie drogi, wodociągu albo kanalizacji",
+          "Opłata adiacencka po podziale nieruchomości albo scaleniu i podziale",
+          "Renta planistyczna przy sprzedaży po zmianie planu miejscowego",
+          "Odszkodowanie, gdy plan miejscowy obniżył wartość nieruchomości",
+          "Odszkodowanie za grunt przejęty pod drogę publiczną albo wywłaszczony",
+          "Odszkodowanie za działki wydzielone pod drogi przy podziale nieruchomości",
+          "Aktualizacja opłaty rocznej za użytkowanie wieczyste",
+        ],
+      },
+      {
+        heading: "Opłata adiacencka",
+        paragraphs: [
+          "Gmina może pobrać opłatę adiacencką, gdy wartość nieruchomości wzrosła po wybudowaniu infrastruktury z udziałem środków publicznych albo po podziale nieruchomości. Wysokość opłaty zależy od różnicy wartości przed zmianą i po niej, którą określa operat szacunkowy, oraz od stawki procentowej z uchwały rady gminy.",
+          "Jeśli wzrost wartości z operatu gminy wydaje się zawyżony, właściciel może przedstawić własny operat i odwołać się od decyzji do samorządowego kolegium odwoławczego.",
+        ],
+      },
+      {
+        heading: "Renta planistyczna i zmiana planu",
+        paragraphs: [
+          "Gdy po uchwaleniu albo zmianie planu miejscowego wartość nieruchomości wzrosła, a właściciel ją sprzeda, gmina może pobrać jednorazową opłatę, czyli rentę planistyczną. Gdy plan obniżył wartość, właściciel może w określonych przypadkach żądać odszkodowania. W obu sytuacjach podstawą jest różnica wartości określona w operacie szacunkowym.",
+        ],
+      },
+      {
+        heading: "Wywłaszczenie i grunt pod drogę",
+        paragraphs: [
+          "Gdy nieruchomość albo jej część przechodzi na własność Skarbu Państwa albo samorządu, np. pod drogę publiczną, właścicielowi przysługuje odszkodowanie. Organ ustala je na podstawie operatu szacunkowego.",
+          "Właściciel może zlecić własny operat, żeby sprawdzić, czy proponowana kwota odpowiada wartości gruntu, i przedstawić go w postępowaniu albo w odwołaniu.",
+        ],
+      },
+      {
+        heading: "Opłata za użytkowanie wieczyste",
+        paragraphs: [
+          "Gdy urząd wypowiada dotychczasową opłatę roczną i proponuje nową, wyższą, opiera się na operacie szacunkowym. Użytkownik wieczysty może ją zakwestionować wnioskiem do samorządowego kolegium odwoławczego. Własny operat pomaga wykazać, że nowa opłata jest za wysoka.",
+        ],
+      },
+      {
+        heading: "Jakie dokumenty przygotować",
+        paragraphs: ["Do wyceny przydadzą się:"],
+        list: [
+          "Decyzja albo pismo z urzędu, które dotyczy nieruchomości",
+          "Operat sporządzony na zlecenie urzędu, jeśli go masz",
+          "Numer księgi wieczystej",
+          "Wypis i wyrys z ewidencji gruntów",
+          "Wypis z miejscowego planu, a przy zmianie planu także z poprzedniego",
+        ],
+      },
+      {
+        heading: "Ile kosztuje wycena dla urzędu",
+        paragraphs: [
+          "Cena zależy od rodzaju sprawy, liczby działek i dokumentów, które są dostępne. Dokładną cenę podajemy bezpłatnie po krótkiej rozmowie.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Czy mogę nie zgodzić się z operatem sporządzonym dla urzędu?",
+        answer:
+          "Tak. Operat jest dowodem w postępowaniu, ale strona może zgłaszać do niego uwagi, przedstawić własny operat i odwołać się od decyzji.",
+      },
+      {
+        question: "Od czego zależy wysokość opłaty adiacenckiej?",
+        answer:
+          "Od wzrostu wartości nieruchomości, który określa operat szacunkowy, i od stawki procentowej ustalonej przez radę gminy w uchwale.",
+      },
+      {
+        question: "Czy sporządzacie operaty także dla gmin i urzędów?",
+        answer:
+          "Tak. Sporządzamy operaty zarówno dla właścicieli nieruchomości, jak i dla samorządów i instytucji publicznych.",
+      },
+    ],
+    related: ["wycena-dzialki", "sluzebnosc-przesylu", "wycena-nieruchomosci-komercyjnych"],
   },
 };
