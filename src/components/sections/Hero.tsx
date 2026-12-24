@@ -56,7 +56,7 @@ export default function Hero({
         <div className="flex flex-col items-center text-center min-[1600px]:items-stretch min-[1600px]:text-left min-[1600px]:flex-row min-[1600px]:justify-between gap-6 p-4 min-[1600px]:p-8 w-[90%] border-t border-b border-white max-md:grid max-md:grid-cols-2 max-md:gap-x-4 max-md:gap-y-3 max-md:[@media(max-height:700px)]:gap-y-2">
           <div className="w-full min-[1600px]:w-[clamp(280px,21vw,400px)] min-[1600px]:shrink-0 text-l font-normal text-white text-justify hyphens-auto max-md:col-span-2 max-md:mx-auto max-md:max-w-[62ch] max-md:text-pretty max-sm:text-sm max-md:hidden">
             Sprawy majątkowe i prawne wymagają spokoju, doświadczenia i
-            precyzyjnych rozwiązań - dostarczam to, co najważniejsze:
+            precyzyjnych rozwiązań - dostarczamy to, co najważniejsze:
             pewność, bezpieczeństwo i przejrzyste zasady współpracy.
           </div>
           <div className="flex justify-center flex-col max-md:hidden">

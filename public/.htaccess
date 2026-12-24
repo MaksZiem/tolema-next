@@ -13,6 +13,21 @@ ErrorDocument 404 /404.html
   RewriteCond %{REQUEST_URI} !/$
   RewriteRule ^ https://tolema.pl%{REQUEST_URI}/ [R=301,L]
 
+  # Przekierowania adresow stoja przed regulami www i https, zeby http, www i https
+  # dostawaly jeden skok prosto na docelowa strone (seo.md, punkt 2.10a).
+  # Angielskie adresy (28.10-23.12.2026) -> polskie (seo.md, punkt 2.4).
+  RewriteRule ^offer/?$ https://tolema.pl/oferta/ [R=301,L]
+  RewriteRule ^process/?$ https://tolema.pl/jak-przebiega-wycena/ [R=301,L]
+  RewriteRule ^contact/?$ https://tolema.pl/kontakt/ [R=301,L]
+  # Stare adresy WordPressa. /kontakt/ i /oferta/ sa znowu prawdziwymi stronami, wiec ich tu nie ma.
+  # Gdy powstanie podstrona (np. /cennik/), usun jej adres z tych regul (seo.md, punkt 3.3).
+  RewriteRule ^(cennik|biegli-sadowi)/?$ https://tolema.pl/oferta/ [R=301,L]
+  RewriteRule ^polityka-cookies/?$ https://tolema.pl/polityka-prywatnosci/ [R=301,L]
+  RewriteRule ^(o-nas|wykonane-wyceny|aktualnosci|nowa-strona-www|zmiany-w-uzytkowaniu-wieczystym-uchwalone|piekarnia-z-czescia-handlowa|sortownia-owocow|koparko-ladowarka-jcb-4cx-z-osprzetem)/?$ https://tolema.pl/ [R=301,L]
+  RewriteRule ^(category|author|project|projects|tag)/ https://tolema.pl/ [R=301,L]
+  RewriteRule ^(post|page|project|category|author)-sitemap\.xml$ https://tolema.pl/sitemap.xml [R=301,L]
+  RewriteRule ^sitemap_index\.xml$ https://tolema.pl/sitemap.xml [R=301,L]
+
   RewriteCond %{HTTP_HOST} ^www\.tolema\.pl$ [NC]
   RewriteRule ^ https://tolema.pl%{REQUEST_URI} [R=301,L]
 
@@ -23,22 +38,6 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTPS} !=on
   RewriteCond %{ENV:HTTPS} !=on
   RewriteRule ^ https://tolema.pl%{REQUEST_URI} [R=301,L]
-</IfModule>
-
-<IfModule mod_alias.c>
-  # Angielskie adresy (28.10-23.12.2026) -> polskie (seo.md, punkt 2.4).
-  RedirectMatch 301 ^/offer/?$ https://tolema.pl/oferta/
-  RedirectMatch 301 ^/process/?$ https://tolema.pl/jak-przebiega-wycena/
-  RedirectMatch 301 ^/contact/?$ https://tolema.pl/kontakt/
-
-  # Stare adresy WordPressa. /kontakt/ i /oferta/ sa znowu prawdziwymi stronami, wiec ich tu nie ma.
-  # Gdy powstanie podstrona (np. /cennik/), usun jej adres z tych regul (seo.md, punkt 3.3).
-  RedirectMatch 301 ^/(cennik|biegli-sadowi)/?$ https://tolema.pl/oferta/
-  RedirectMatch 301 ^/polityka-cookies/?$ https://tolema.pl/polityka-prywatnosci/
-  RedirectMatch 301 ^/(o-nas|wykonane-wyceny|aktualnosci|nowa-strona-www|zmiany-w-uzytkowaniu-wieczystym-uchwalone|piekarnia-z-czescia-handlowa|sortownia-owocow|koparko-ladowarka-jcb-4cx-z-osprzetem)/?$ https://tolema.pl/
-  RedirectMatch 301 ^/(category|author|project|projects|tag)/.*$ https://tolema.pl/
-  RedirectMatch 301 ^/(post|page|project|category|author)-sitemap\.xml$ https://tolema.pl/sitemap.xml
-  RedirectMatch 301 ^/sitemap_index\.xml$ https://tolema.pl/sitemap.xml
 </IfModule>
 
 <IfModule mod_headers.c>
