@@ -23,6 +23,30 @@ export const services = [
     group: "Co wyceniamy",
     offerTags: ["Nieruchomości rolne", "Sady i uprawy"],
   },
+  {
+    slug: "wycena-domu",
+    label: "Wycena domu",
+    group: "Co wyceniamy",
+    offerTags: ["Wycena domu", "Wycena budynku", "Budynki mieszkalne", "Dwory i wille"],
+  },
+  {
+    slug: "wycena-mieszkania",
+    label: "Wycena mieszkania",
+    group: "Co wyceniamy",
+    offerTags: ["Wycena mieszkania", "Lokal mieszkalny", "Lokal spółdzielczy"],
+  },
+  {
+    slug: "operat-szacunkowy-do-kredytu",
+    label: "Operat szacunkowy do kredytu",
+    group: "W jakim celu",
+    offerTags: [],
+  },
+  {
+    slug: "wycena-do-spadku-i-darowizny",
+    label: "Wycena do spadku i darowizny",
+    group: "W jakim celu",
+    offerTags: [],
+  },
 ] as const satisfies readonly {
   slug: string;
   label: string;

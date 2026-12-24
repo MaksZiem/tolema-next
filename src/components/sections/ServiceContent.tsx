@@ -94,7 +94,7 @@ export default function ServiceContent({ slug }: { slug: ServiceSlug }) {
           </nav>
 
           <h1 className="mt-6 max-w-3xl text-4xl font-thin leading-[1.05] tracking-tight md:text-5xl">
-            {text.h1} <span className="font-semibold">{text.h1Strong}</span>
+            {noOrphans(text.h1)} <span className="font-semibold">{noOrphans(text.h1Strong)}</span>
           </h1>
 
           <p className={`mt-6 max-w-2xl ${bodyText}`}>
@@ -117,7 +117,7 @@ export default function ServiceContent({ slug }: { slug: ServiceSlug }) {
         <div className="mx-auto max-w-[1000px] divide-y divide-black/10 border-y border-black/10">
           {text.sections.map((section) => (
             <div key={section.heading} className={sectionRow}>
-              <h2 className={sectionHeading}>{section.heading}</h2>
+              <h2 className={sectionHeading}>{noOrphans(section.heading)}</h2>
               <div className="mt-5 space-y-5 md:mt-1">
                 {section.paragraphs?.map((p) => (
                   <p key={p} className={bodyText}>
@@ -183,7 +183,7 @@ export default function ServiceContent({ slug }: { slug: ServiceSlug }) {
             {text.faq.map((item) => (
               <details key={item.question} className="group border-b border-black/10">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-6 [&::-webkit-details-marker]:hidden">
-                  <h3 className="text-lg font-normal md:text-xl">{item.question}</h3>
+                  <h3 className="text-lg font-normal md:text-xl">{noOrphans(item.question)}</h3>
                   <span
                     aria-hidden="true"
                     className="text-3xl font-thin leading-none text-[#D4B876] transition-transform duration-300 group-open:rotate-45"
