@@ -36,6 +36,42 @@ export const services = [
     offerTags: ["Wycena mieszkania", "Lokal mieszkalny", "Lokal spółdzielczy"],
   },
   {
+    slug: "wycena-maszyn-i-urzadzen",
+    label: "Wycena maszyn i urządzeń",
+    group: "Co wyceniamy",
+    offerTags: [
+      "Maszyny budowlane",
+      "Maszyny rolnicze",
+      "Maszyny przemysłowe",
+      "Linie technologiczne",
+      "Środki trwałe",
+    ],
+  },
+  {
+    slug: "kosztorysy-i-szkody",
+    label: "Kosztorysy i szacowanie szkód",
+    group: "Co wyceniamy",
+    offerTags: [
+      "Kosztorys po zalaniu",
+      "Kosztorys ubezpieczeniowy",
+      "Szkody powykonawcze",
+      "Nienależyte wykonanie prac",
+      "Kosztorys powykonawczy",
+      "Szacowanie strat",
+    ],
+  },
+  {
+    slug: "sluzebnosc-przesylu",
+    label: "Wycena służebności przesyłu",
+    group: "Co wyceniamy",
+    offerTags: [
+      "Wycena służebności",
+      "Bezumowne korzystanie z nieruchomości",
+      "Droga konieczna",
+      "Przejazd i przechód",
+    ],
+  },
+  {
     slug: "operat-szacunkowy-do-kredytu",
     label: "Operat szacunkowy do kredytu",
     group: "W jakim celu",
@@ -44,6 +80,12 @@ export const services = [
   {
     slug: "wycena-do-spadku-i-darowizny",
     label: "Wycena do spadku i darowizny",
+    group: "W jakim celu",
+    offerTags: [],
+  },
+  {
+    slug: "wycena-do-podzialu-majatku",
+    label: "Wycena do podziału majątku",
     group: "W jakim celu",
     offerTags: [],
   },

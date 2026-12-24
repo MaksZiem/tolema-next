@@ -123,6 +123,7 @@ export const serviceTexts: Record<ServiceSlug, ServiceText> = {
     ],
     related: [
       "wycena-gospodarstwa-rolnego-i-sadu",
+      "sluzebnosc-przesylu",
       "operat-szacunkowy-do-kredytu",
       "wycena-do-spadku-i-darowizny",
     ],
@@ -222,7 +223,12 @@ export const serviceTexts: Record<ServiceSlug, ServiceText> = {
           "Tak. Posiadamy uprawnienia do szacowania ruchomości, maszyn i urządzeń, więc ciągniki, opryskiwacze i inny sprzęt możemy wycenić razem z resztą gospodarstwa.",
       },
     ],
-    related: ["wycena-dzialki", "wycena-do-spadku-i-darowizny"],
+    related: [
+      "wycena-dzialki",
+      "wycena-maszyn-i-urzadzen",
+      "wycena-do-spadku-i-darowizny",
+      "wycena-do-podzialu-majatku",
+    ],
   },
   "wycena-domu": {
     title: "Wycena domu i budynku mieszkalnego – Grójec | TOLEMA",
@@ -319,9 +325,10 @@ export const serviceTexts: Record<ServiceSlug, ServiceText> = {
     ],
     related: [
       "wycena-mieszkania",
+      "wycena-dzialki",
       "operat-szacunkowy-do-kredytu",
       "wycena-do-spadku-i-darowizny",
-      "wycena-dzialki",
+      "wycena-do-podzialu-majatku",
     ],
   },
   "wycena-mieszkania": {
@@ -411,7 +418,13 @@ export const serviceTexts: Record<ServiceSlug, ServiceText> = {
           "Ceny w ogłoszeniach to oczekiwania sprzedających. W operacie korzystamy z cen transakcyjnych, czyli kwot, za które podobne mieszkania rzeczywiście zostały sprzedane. Dlatego wartość z operatu bywa inna niż ceny z portali ogłoszeniowych.",
       },
     ],
-    related: ["wycena-domu", "operat-szacunkowy-do-kredytu", "wycena-do-spadku-i-darowizny"],
+    related: [
+      "wycena-domu",
+      "operat-szacunkowy-do-kredytu",
+      "wycena-do-spadku-i-darowizny",
+      "wycena-do-podzialu-majatku",
+      "kosztorysy-i-szkody",
+    ],
   },
   "operat-szacunkowy-do-kredytu": {
     title: "Operat szacunkowy do kredytu – Grójec | TOLEMA",
@@ -589,6 +602,391 @@ export const serviceTexts: Record<ServiceSlug, ServiceText> = {
       "wycena-domu",
       "wycena-gospodarstwa-rolnego-i-sadu",
       "wycena-dzialki",
+      "wycena-do-podzialu-majatku",
+    ],
+  },
+  "wycena-maszyn-i-urzadzen": {
+    title: "Wycena maszyn i urządzeń – Grójec | TOLEMA",
+    description:
+      "TOLEMA z Grójca wycenia maszyny rolnicze, budowlane i przemysłowe, linie technologiczne i wyposażenie: do sprzedaży, ubezpieczenia, sądu i podziału majątku.",
+    keywords:
+      "wycena maszyn i urządzeń, wycena maszyn rolniczych, wycena maszyn budowlanych, wycena ciągnika, wycena koparki, wycena linii technologicznej, wycena środków trwałych, rzeczoznawca maszyn i urządzeń, wycena wyposażenia",
+    h1: "Wycena maszyn",
+    h1Strong: "i urządzeń",
+    lead: "Posiadamy uprawnienia do szacowania ruchomości, maszyn, urządzeń i środków technicznych. Wyceniamy pojedyncze maszyny, całe parki maszynowe i linie technologiczne, a także wyposażenie firm, gabinetów i domów.",
+    serviceType: "Wycena maszyn, urządzeń i ruchomości",
+    sections: [
+      {
+        heading: "Kiedy potrzebna jest wycena maszyn",
+        list: [
+          "Sprzedaż, zakup i likwidacja majątku",
+          "Ubezpieczenie maszyn i urządzeń",
+          "Postępowania sądowe i egzekucyjne",
+          "Inwentaryzacja środków trwałych",
+          "Aport maszyn do spółki",
+          "Podział majątku i spadek",
+          "Podatek od zakupu używanej maszyny, gdy urząd skarbowy kwestionuje jej wartość",
+        ],
+      },
+      {
+        heading: "Jakie maszyny wyceniamy",
+        list: [
+          "Maszyny rolnicze i sadownicze, ciągniki",
+          "Maszyny budowlane i drogowe: koparki, koparko-ładowarki, ładowarki",
+          "Maszyny przemysłowe, linie i ciągi technologiczne",
+          "Wózki widłowe i podnośniki",
+          "Maszyny leśne i maszyny przemysłu drzewnego",
+          "Samochody specjalistyczne, pojazdy nietypowe, naczepy, przyczepy i cysterny",
+          "Tabor kolejowy: lokomotywy i wagony",
+          "Urządzenia miernicze i pomiarowe, środki trwałe i niskocenne",
+        ],
+      },
+      {
+        heading: "Wyposażenie i inne ruchomości",
+        paragraphs: [
+          "Wyceniamy też wyposażenie i inne ruchomości, pojedynczo albo w ramach inwentaryzacji całego majątku ruchomego:",
+        ],
+        list: [
+          "Wyposażenie mieszkań i domów, sprzęt RTV, AGD i komputerowy",
+          "Wyposażenie warsztatów i parków maszynowych",
+          "Sprzęt medyczny i stomatologiczny, wyposażenie gabinetów i przychodni",
+          "Wyposażenie salonów kosmetycznych, siłowni i myjni",
+          "Stany magazynowe",
+          "Jachty i sprzęt wodny",
+        ],
+      },
+      {
+        heading: "Od czego zależy wartość maszyny",
+        list: [
+          "Marka, model i rok produkcji",
+          "Liczba motogodzin albo przebieg",
+          "Stan techniczny i zużycie",
+          "Osprzęt i wyposażenie dodatkowe",
+          "Historia napraw i serwisu",
+          "Popyt na rynku używanych maszyn",
+        ],
+      },
+      {
+        heading: "Jak wyceniamy maszyny",
+        paragraphs: [
+          "Najczęściej stosujemy podejście porównawcze. Zestawiamy maszynę z cenami podobnych maszyn na rynku wtórnym i uwzględniamy różnice w wieku, stanie i wyposażeniu.",
+          "Gdy maszyna jest nietypowa albo rynek wtórny jest mały, np. przy liniach technologicznych, stosujemy podejście kosztowe: ustalamy koszt nowej maszyny o podobnych parametrach i pomniejszamy go o zużycie. Wycena opiera się na oględzinach maszyny i jej dokumentacji.",
+        ],
+      },
+      {
+        heading: "Jakie dokumenty przygotować",
+        paragraphs: ["Do wyceny maszyn przydadzą się:"],
+        list: [
+          "Wykaz maszyn z marką, modelem, rokiem produkcji i numerem seryjnym",
+          "Dowód rejestracyjny, jeśli maszyna go ma",
+          "Faktura albo umowa zakupu",
+          "Książka serwisowa i dokumenty napraw",
+          "Przy środkach trwałych: ewidencja środków trwałych",
+        ],
+      },
+      {
+        heading: "Ile kosztuje wycena maszyn",
+        paragraphs: [
+          "Cena zależy od liczby i rodzaju maszyn oraz od celu wyceny. Dokładną cenę podajemy bezpłatnie po krótkiej rozmowie.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Czy wyceniacie cały park maszynowy naraz?",
+        answer:
+          "Tak. Wyceniamy zarówno pojedyncze maszyny, jak i całe parki maszynowe oraz linie technologiczne.",
+      },
+      {
+        question: "Czy wycena przyda się przy podatku od zakupu używanej maszyny?",
+        answer:
+          "Tak. Przy zakupie używanej maszyny, np. od osoby prywatnej, podatek od czynności cywilnoprawnych liczy się od jej wartości rynkowej. Jeśli urząd skarbowy uzna podaną wartość za zaniżoną, wycena pomaga ją uzasadnić.",
+      },
+      {
+        question: "Czy maszyny rolnicze można wycenić razem z gospodarstwem?",
+        answer:
+          "Tak. Maszyny wyceniamy osobno albo razem z gospodarstwem rolnym, więc całe gospodarstwo i sprzęt można wycenić w jednej firmie.",
+      },
+    ],
+    related: [
+      "wycena-gospodarstwa-rolnego-i-sadu",
+      "wycena-do-podzialu-majatku",
+      "kosztorysy-i-szkody",
+    ],
+  },
+  "kosztorysy-i-szkody": {
+    title: "Kosztorysy i szacowanie szkód – Grójec | TOLEMA",
+    description:
+      "TOLEMA z Grójca sporządza kosztorysy szkód po zalaniu i pożarze, kosztorysy ubezpieczeniowe oraz kosztorysy wad i błędów wykonawcy, także do sądu.",
+    keywords:
+      "kosztorys po zalaniu, kosztorys po zalaniu mieszkania, kosztorys szkody, kosztorys naprawy, kosztorys ubezpieczeniowy, kosztorys szkody pożarowej, kosztorys wad budowlanych, kosztorys powykonawczy, szacowanie szkód",
+    h1: "Kosztorysy",
+    h1Strong: "i szacowanie szkód",
+    lead: "Sporządzamy kosztorysy napraw i szacunki szkód po zalaniu, pożarze i innych zdarzeniach, a także kosztorysy wad i błędów wykonawców. Przydają się w rozmowie z ubezpieczycielem, w sporze z wykonawcą i w sądzie. Mamy doświadczenie w sprawach sądowych dotyczących błędów wykonawczych i zalań.",
+    serviceType: "Kosztorysowanie i szacowanie szkód",
+    sections: [
+      {
+        heading: "Kiedy potrzebny jest kosztorys",
+        list: [
+          "Zalanie mieszkania, sufitu, łazienki albo domu",
+          "Pożar i inne zdarzenia losowe",
+          "Odszkodowanie z ubezpieczenia, gdy kwota od ubezpieczyciela wydaje się za niska",
+          "Roszczenie wobec sprawcy szkody, np. sąsiada z góry",
+          "Wady i błędy wykonawcy, nienależyte wykonanie prac",
+          "Rozliczenie z wykonawcą za wykonane prace",
+          "Spór sądowy o szkodę albo o wynagrodzenie wykonawcy",
+        ],
+      },
+      {
+        heading: "Jakie kosztorysy sporządzamy",
+        list: [
+          "Kosztorys szkody: koszt przywrócenia stanu sprzed zdarzenia",
+          "Kosztorys ubezpieczeniowy, do zgłoszenia szkody albo odwołania od decyzji ubezpieczyciela",
+          "Kosztorys naprawy wad i usunięcia błędów wykonawczych",
+          "Kosztorys powykonawczy: wartość prac, które faktycznie wykonano",
+          "Kosztorys poszczególnych prac budowlanych",
+          "Kosztorys dla banku",
+        ],
+      },
+      {
+        heading: "Jak sporządzamy kosztorys",
+        paragraphs: [
+          "Zaczynamy od oględzin i zdjęć uszkodzeń. Potem ustalamy zakres prac potrzebnych do naprawy, liczymy ich ilość i wyceniamy je według aktualnych cen robót budowlanych i materiałów.",
+          "Kosztorys pokazuje każdą pozycję osobno: robociznę, materiały i sprzęt. Dzięki temu łatwo go porównać z wyceną ubezpieczyciela albo z rozliczeniem wykonawcy.",
+        ],
+      },
+      {
+        heading: "Spór z ubezpieczycielem albo wykonawcą",
+        paragraphs: [
+          "Ubezpieczyciel sam wycenia szkodę i nie zawsze uwzględnia wszystkie potrzebne prace. Niezależny kosztorys pomaga sprawdzić, czy odszkodowanie pokrywa rzeczywisty koszt naprawy, i może być podstawą odwołania albo pozwu.",
+          "W sporze z wykonawcą kosztorys pokazuje, ile kosztuje usunięcie wad albo ile są warte prace, które faktycznie wykonano.",
+        ],
+      },
+      {
+        heading: "Szkody w wyposażeniu i drzewostanie",
+        paragraphs: [
+          "Szacujemy też szkody w wyposażeniu, meblach i sprzęcie, np. po zalaniu albo pożarze, a także szkody w drzewostanie i utracone korzyści.",
+        ],
+      },
+      {
+        heading: "Co przygotować",
+        paragraphs: ["Do kosztorysu przydadzą się:"],
+        list: [
+          "Zdjęcia szkody, najlepiej zrobione zaraz po zdarzeniu",
+          "Protokół szkody i decyzja ubezpieczyciela, jeśli są",
+          "Umowa z wykonawcą, kosztorys ofertowy i protokoły odbioru, jeśli spór dotyczy wykonawcy",
+          "Rachunki i dokumenty zakupu zniszczonych rzeczy",
+        ],
+      },
+      {
+        heading: "Ile kosztuje kosztorys",
+        paragraphs: [
+          "Cena zależy od zakresu szkody albo prac i od celu kosztorysu. Dokładną cenę podajemy bezpłatnie po krótkiej rozmowie.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Czy można podważyć wycenę szkody przez ubezpieczyciela?",
+        answer:
+          "Tak. Jeśli odszkodowanie jest za niskie, można złożyć odwołanie do ubezpieczyciela, a potem skierować sprawę do sądu. Niezależny kosztorys pokazuje rzeczywisty koszt naprawy i jest argumentem w obu przypadkach.",
+      },
+      {
+        question: "Czy z naprawą trzeba czekać na kosztorys?",
+        answer:
+          "Najlepiej, żeby kosztorys powstał przed naprawą, bo wtedy uszkodzenia można obejrzeć i udokumentować. Jeśli naprawa już się odbyła, ważne są zdjęcia, rachunki i opis wykonanych prac.",
+      },
+      {
+        question: "Czy kosztorys przyda się w sądzie?",
+        answer:
+          "Tak. Kosztorys pomaga wyliczyć i uzasadnić kwotę roszczenia w pozwie. Gdy strony spierają się co do wysokości szkody, sąd zwykle powołuje biegłego.",
+      },
+    ],
+    related: ["wycena-mieszkania", "wycena-domu", "wycena-maszyn-i-urzadzen"],
+  },
+  "sluzebnosc-przesylu": {
+    title: "Wycena służebności przesyłu – Grójec | TOLEMA",
+    description:
+      "TOLEMA z Grójca wycenia wynagrodzenie za służebność przesyłu i za bezumowne korzystanie z gruntu pod liniami energetycznymi, gazociągami i wodociągami.",
+    keywords:
+      "służebność przesyłu, wycena służebności przesyłu, wynagrodzenie za służebność przesyłu, służebność przesyłu cena za m2, operat szacunkowy służebność przesyłu, odszkodowanie za słup na działce, linia energetyczna na działce odszkodowanie, bezumowne korzystanie z nieruchomości",
+    h1: "Wycena służebności",
+    h1Strong: "przesyłu",
+    lead: "Przez wiele działek biegną linie energetyczne, gazociągi, wodociągi albo kanalizacja. Właściciel gruntu może domagać się za to wynagrodzenia. Sporządzamy operaty szacunkowe, które określają wynagrodzenie za ustanowienie służebności przesyłu i za bezumowne korzystanie z gruntu w przeszłości.",
+    serviceType: "Wycena służebności przesyłu",
+    sections: [
+      {
+        heading: "Kiedy potrzebna jest wycena",
+        list: [
+          "Negocjacje z przedsiębiorstwem przesyłowym, np. energetycznym albo gazowniczym",
+          "Sprawa sądowa o ustanowienie służebności przesyłu",
+          "Roszczenie o wynagrodzenie za bezumowne korzystanie z gruntu",
+          "Nowa inwestycja, np. budowa linii albo gazociągu przez działkę",
+          "Sprzedaż działki, przez którą biegnie sieć",
+          "Spadek i podział majątku, gdy działka jest obciążona",
+        ],
+      },
+      {
+        heading: "Jakie urządzenia przesyłowe",
+        list: [
+          "Linie energetyczne napowietrzne i kablowe, słupy i stacje transformatorowe",
+          "Gazociągi",
+          "Wodociągi i kanalizacja",
+          "Ciepłociągi",
+          "Sieci telekomunikacyjne",
+        ],
+      },
+      {
+        heading: "Od czego zależy wysokość wynagrodzenia",
+        list: [
+          "Rodzaj urządzenia i jego parametry, np. napięcie linii",
+          "Szerokość pasa gruntu, w którym korzystanie jest ograniczone",
+          "Wartość rynkowa gruntu",
+          "Przeznaczenie działki w planie miejscowym, np. pod zabudowę",
+          "Zakres ograniczeń, np. zakaz zabudowy albo nasadzeń",
+          "Okres korzystania z gruntu bez tytułu prawnego, przy bezumownym korzystaniu",
+        ],
+      },
+      {
+        heading: "Jak wyceniamy służebność przesyłu",
+        paragraphs: [
+          "Najpierw ustalamy wartość rynkową działki i pas gruntu, w którym urządzenie przesyłowe ogranicza korzystanie z niej. Potem określamy, o ile służebność zmniejsza wartość nieruchomości i jak bardzo ogranicza właściciela.",
+          "Przy bezumownym korzystaniu ustalamy, ile wynosiłoby wynagrodzenie, gdyby przedsiębiorstwo korzystało z gruntu na podstawie umowy, za okres, którego dotyczy roszczenie.",
+        ],
+      },
+      {
+        heading: "Inne służebności, które wyceniamy",
+        list: [
+          "Droga konieczna",
+          "Służebność przejazdu i przechodu",
+          "Inne służebności gruntowe",
+          "Służebności osobiste, np. służebność mieszkania",
+        ],
+      },
+      {
+        heading: "Jakie dokumenty przygotować",
+        paragraphs: ["Do wyceny służebności przydadzą się:"],
+        list: [
+          "Numer księgi wieczystej",
+          "Wypis i wyrys z ewidencji gruntów",
+          "Mapa z przebiegiem sieci, np. mapa zasadnicza, jeśli jest",
+          "Wypis z miejscowego planu albo decyzja o warunkach zabudowy, jeśli jest",
+          "Korespondencja z przedsiębiorstwem przesyłowym, jeśli była",
+        ],
+      },
+      {
+        heading: "Ile kosztuje wycena służebności przesyłu",
+        paragraphs: [
+          "Cena zależy od wielkości działki, rodzaju i długości sieci oraz od tego, czy trzeba wycenić też bezumowne korzystanie. Dokładną cenę podajemy bezpłatnie po krótkiej rozmowie.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Ile wynosi wynagrodzenie za m² pod linią energetyczną?",
+        answer:
+          "Nie ma jednej stawki. Wysokość zależy od wartości gruntu, przeznaczenia działki, rodzaju urządzenia i szerokości pasa ograniczeń, dlatego każdą działkę wyceniamy osobno.",
+      },
+      {
+        question: "Czy wynagrodzenie za służebność przesyłu jest jednorazowe?",
+        answer:
+          "Może być jednorazowe albo okresowe, np. roczne. Sposób zapłaty ustalają strony w umowie, a w sporze decyduje sąd.",
+      },
+      {
+        question: "Czy operat przesądza, że wynagrodzenie mi się należy?",
+        answer:
+          "Nie. Operat określa wysokość wynagrodzenia. To, czy roszczenie przysługuje, np. gdy przedsiębiorstwo powołuje się na zasiedzenie służebności, jest kwestią prawną, którą rozstrzyga sąd.",
+      },
+    ],
+    related: ["wycena-dzialki", "wycena-gospodarstwa-rolnego-i-sadu"],
+  },
+  "wycena-do-podzialu-majatku": {
+    title: "Wycena do podziału majątku – Grójec | TOLEMA",
+    description:
+      "TOLEMA z Grójca wycenia majątek do podziału po rozwodzie i do zniesienia współwłasności: nieruchomości, maszyny, wyposażenie i firmy.",
+    keywords:
+      "wycena do podziału majątku, wycena nieruchomości do podziału majątku, wycena domu do podziału majątku, wycena mieszkania do podziału majątku, operat szacunkowy podział majątku, podział majątku po rozwodzie wycena, wycena do zniesienia współwłasności",
+    h1: "Wycena",
+    h1Strong: "do podziału majątku",
+    lead: "Wyceniamy majątek do podziału po rozwodzie, separacji albo ustanowieniu rozdzielności majątkowej, a także do zniesienia współwłasności. Sporządzamy operaty szacunkowe nieruchomości i wyceniamy maszyny, wyposażenie oraz firmy, więc cały majątek można wycenić w jednej firmie.",
+    serviceType: "Wycena majątku do podziału i zniesienia współwłasności",
+    sections: [
+      {
+        heading: "Kiedy potrzebna jest wycena",
+        list: [
+          "Podział majątku wspólnego po rozwodzie albo separacji",
+          "Podział majątku po ustanowieniu rozdzielności majątkowej",
+          "Zniesienie współwłasności, np. domu należącego do rodzeństwa",
+          "Spłata jednego z małżonków albo współwłaścicieli",
+          "Rozliczenie nakładów z majątku osobistego na wspólny i odwrotnie",
+          "Podział majątku u notariusza albo w sądzie",
+        ],
+      },
+      {
+        heading: "Co wyceniamy",
+        list: [
+          "Mieszkania, domy i działki",
+          "Gospodarstwa rolne i sady",
+          "Lokale użytkowe i nieruchomości komercyjne",
+          "Maszyny, urządzenia i środki techniczne",
+          "Wyposażenie domu, mieszkania albo warsztatu",
+          "Przedsiębiorstwa, udziały w spółkach i działalność gospodarczą",
+        ],
+      },
+      {
+        heading: "Na jaki dzień wycenia się majątek",
+        paragraphs: [
+          "Przy podziale majątku wspólnego przyjmuje się stan składników majątku z dnia ustania wspólności majątkowej, np. z dnia uprawomocnienia się wyroku rozwodowego, i ceny z dnia dokonywania podziału. Tak przyjmuje orzecznictwo Sądu Najwyższego.",
+          "Jeśli po ustaniu wspólności jeden z małżonków np. wyremontował dom za własne pieniądze, wyceniamy dom według stanu sprzed remontu, ale po dzisiejszych cenach. Dlatego w zleceniu warto od razu podać właściwą datę i opisać zmiany, które zaszły później.",
+        ],
+      },
+      {
+        heading: "Kto może zlecić wycenę",
+        paragraphs: [
+          "Wycenę może zlecić jeden z małżonków albo współwłaścicieli, wszyscy wspólnie albo sąd. Wspólne zlecenie często ułatwia porozumienie, bo obie strony opierają się na tej samej wartości.",
+          "Operat zamówiony przez jedną stronę przyda się w negocjacjach i przy ugodzie. W sporze sądowym sąd traktuje go jako stanowisko strony i zwykle powołuje biegłego.",
+        ],
+      },
+      {
+        heading: "Jakie dokumenty przygotować",
+        paragraphs: ["Do wyceny przydadzą się:"],
+        list: [
+          "Numery ksiąg wieczystych nieruchomości",
+          "Wyrok rozwodowy albo umowa o rozdzielności majątkowej, z datą",
+          "Lista ruchomości, maszyn i wyposażenia do wyceny",
+          "Informacje o remontach, zwłaszcza tych po ustaniu wspólności",
+          "Przy firmie: sprawozdania finansowe albo dane księgowe",
+        ],
+      },
+      {
+        heading: "Ile kosztuje wycena do podziału majątku",
+        paragraphs: [
+          "Cena zależy od tego, co i ile trzeba wycenić. Dokładną cenę podajemy bezpłatnie po krótkiej rozmowie.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Na jaki dzień wycenia się dom do podziału majątku?",
+        answer:
+          "Według jego stanu z dnia ustania wspólności majątkowej, ale według cen z dnia dokonywania podziału. Remont zrobiony później za pieniądze jednego z małżonków nie podnosi więc wartości majątku wspólnego.",
+      },
+      {
+        question: "Czy jeden z małżonków może sam zlecić wycenę?",
+        answer:
+          "Tak. Operat może zlecić każdy z małżonków. Pomaga ocenić, czy proponowana spłata jest uczciwa, i ułatwia ugodę. W sporze sądowym sąd zwykle powołuje biegłego.",
+      },
+      {
+        question: "Czy wyceniacie też firmę należącą do małżonków?",
+        answer:
+          "Tak. Wyceniamy przedsiębiorstwa, udziały w spółkach i działalność gospodarczą, a także maszyny i wyposażenie firmy. Cały majątek do podziału można więc wycenić w jednej firmie.",
+      },
+    ],
+    related: [
+      "wycena-domu",
+      "wycena-mieszkania",
+      "wycena-do-spadku-i-darowizny",
+      "wycena-maszyn-i-urzadzen",
     ],
   },
 };
