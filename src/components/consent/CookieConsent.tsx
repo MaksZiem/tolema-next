@@ -10,6 +10,15 @@ const STORAGE_KEY = "tolema-consent";
 const MAX_AGE_MS = 365 * 24 * 60 * 60 * 1000;
 export const OPEN_CONSENT_EVENT = "tolema:open-consent";
 const CHANGE_EVENT = "tolema:consent-change";
+const BANNER_ID = "cookie-consent";
+const HIDE_STYLE_ID = "cookie-consent-hide";
+
+// Baner jest w HTML od razu, bez czekania na skrypty strony. Dzięki temu na telefonie
+// LCP (tu: tekst baneru) wypada przy pierwszym wyświetleniu. Ten skrypt stoi w HTML przed
+// banerem. Jeśli decyzja już zapadła, ukrywa baner stylem w <head>, zanim przeglądarka go
+// narysuje, więc baner nie miga osobom, które już wybrały.
+// Warunek musi być taki sam jak w parseDecision.
+const HIDE_IF_DECIDED = `try{var d=JSON.parse(localStorage.getItem(${JSON.stringify(STORAGE_KEY)})||"");if(!(Date.now()-d.ts>${MAX_AGE_MS})&&(d.value==="granted"||d.value==="denied")){var s=document.createElement("style");s.id=${JSON.stringify(HIDE_STYLE_ID)};s.textContent="#${BANNER_ID}{display:none}";document.head.appendChild(s)}}catch(e){}`;
 
 type Decision = "granted" | "denied";
 
@@ -64,13 +73,17 @@ function clearGaCookies() {
 }
 
 export default function CookieConsent() {
-  // null na serwerze - baner renderuje się dopiero w przeglądarce, bez błędu hydracji.
-  const raw = useSyncExternalStore(subscribe, readRaw, () => null);
-  const decision = raw === null ? null : parseDecision(raw);
+  // Na serwerze "" (brak decyzji), więc baner trafia do HTML. Po hydracji React czyta
+  // zapisaną decyzję i usuwa baner, jeśli już zapadła.
+  const raw = useSyncExternalStore(subscribe, readRaw, () => "");
+  const decision = parseDecision(raw);
   const [reopened, setReopened] = useState(false);
-  const open = raw !== null && (decision === null || reopened);
+  const open = decision === null || reopened;
 
   useEffect(() => {
+    // Od tej chwili widocznością rządzi React. Styl ze skryptu HIDE_IF_DECIDED ukryłby baner
+    // otwarty ponownie z „Ustawień cookies”, więc go usuwamy.
+    document.getElementById(HIDE_STYLE_ID)?.remove();
     const reopen = () => setReopened(true);
     window.addEventListener(OPEN_CONSENT_EVENT, reopen);
     return () => window.removeEventListener(OPEN_CONSENT_EVENT, reopen);
@@ -92,6 +105,8 @@ export default function CookieConsent() {
 
   return (
     <>
+      {/* Zawsze renderowany, żeby React nie tworzył go od nowa w przeglądarce (wtedy i tak by się nie wykonał). */}
+      <script dangerouslySetInnerHTML={{ __html: HIDE_IF_DECIDED }} />
       {decision === "granted" && (
         <>
           <Script
@@ -109,6 +124,7 @@ gtag('config', '${GA_ID}');`}
 
       {open && (
         <div
+          id={BANNER_ID}
           role="dialog"
           aria-labelledby="cookie-title"
           aria-describedby="cookie-desc"
