@@ -3,7 +3,7 @@ import { Hanken_Grotesk } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/navigation/Navbar";
 import CookieConsent from "@/components/consent/CookieConsent";
-import { SITE_URL, SITE_NAME, COMPANY, OPEN_GRAPH_BASE } from "@/lib/site";
+import { SITE_URL, SITE_NAME, COMPANY, OPEN_GRAPH_BASE, AREA_SERVED } from "@/lib/site";
 
 const hanken = Hanken_Grotesk({
   variable: "--font-hanken",
@@ -63,10 +63,7 @@ const localBusinessJsonLd = {
     addressLocality: COMPANY.city,
     addressCountry: "PL",
   },
-  areaServed: {
-    "@type": "State",
-    name: "Województwo mazowieckie",
-  },
+  areaServed: AREA_SERVED,
 };
 
 export default function RootLayout({

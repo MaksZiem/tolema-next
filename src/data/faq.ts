@@ -17,7 +17,7 @@ export const faqs = [
   {
     question: "Czy realizujecie wyceny poza Grójcem?",
     answer:
-      "Tak. Choć siedziba znajduje się w Grójcu, wyceny realizujemy na terenie całego województwa mazowieckiego, a w uzasadnionych przypadkach - również poza nim.",
+      "Tak. Choć siedziba znajduje się w Grójcu, wyceny realizujemy na terenie całej Polski.",
   },
   {
     question: "Jak długo ważny jest operat szacunkowy?",

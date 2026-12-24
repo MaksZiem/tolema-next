@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
+import Link from "next/link";
 import Footer from "@/components/layout/Footer";
 import ActionButton from "@/components/ui/ActionButton";
 import { noOrphans } from "@/lib/typography";
@@ -229,6 +230,20 @@ const services = [
   },
 ];
 
+// ── TagLabel - etykieta z „Zakresu usług”; gdy ma podstronę, jest linkiem (seo.md, 3.2) ──
+
+function TagLabel({ tag, href }: { tag: string; href?: string }) {
+  if (!href) return <>{noOrphans(tag)}</>;
+  return (
+    <Link
+      href={href}
+      className="underline decoration-[#D4B876] decoration-1 underline-offset-4 transition-colors duration-300 hover:text-[#D4B876]"
+    >
+      {noOrphans(tag)}
+    </Link>
+  );
+}
+
 // ── ServiceSection ────────────────────────────────────────────────────
 
 function ServiceSection({
@@ -240,6 +255,7 @@ function ServiceSection({
   description,
   useCases,
   tags,
+  tagLinks,
 }: {
   id: string;
   dark: boolean;
@@ -250,6 +266,7 @@ function ServiceSection({
   description: string;
   useCases: string[];
   tags: string[];
+  tagLinks: Record<string, string>;
 }) {
   const [tagsExpanded, setTagsExpanded] = useState(false);
   const TAGS_MOBILE_LIMIT = 8;
@@ -345,7 +362,7 @@ function ServiceSection({
             <ul className="md:grid md:grid-cols-2 md:gap-x-10">
               {tags.slice(0, TAGS_MOBILE_LIMIT).map((tag) => (
                 <li key={tag} className={`border-t py-2.5 text-sm font-light ${tagClass}`}>
-                  {noOrphans(tag)}
+                  <TagLabel tag={tag} href={tagLinks[tag]} />
                 </li>
               ))}
             </ul>
@@ -363,7 +380,7 @@ function ServiceSection({
                 <ul className="md:grid md:grid-cols-2 md:gap-x-10">
                   {tags.slice(TAGS_MOBILE_LIMIT).map((tag) => (
                     <li key={tag} className={`border-t py-2.5 text-sm font-light ${tagClass}`}>
-                      {noOrphans(tag)}
+                      <TagLabel tag={tag} href={tagLinks[tag]} />
                     </li>
                   ))}
                 </ul>
@@ -410,7 +427,11 @@ function ServiceSection({
 
 // ── OfferContent ──────────────────────────────────────────────────────
 
-export default function OfferContent() {
+export default function OfferContent({
+  tagLinks = {},
+}: {
+  tagLinks?: Record<string, string>;
+}) {
   const heroRef = useRef<HTMLElement>(null);
   const { scrollYProgress: heroProgress } = useScroll({
     target: heroRef,
@@ -563,7 +584,7 @@ export default function OfferContent() {
 
       {/* ── Service sections ─────────────────────────────────── */}
       {services.map((svc, i) => (
-        <ServiceSection key={svc.id} {...svc} reverse={i % 2 === 1} />
+        <ServiceSection key={svc.id} {...svc} reverse={i % 2 === 1} tagLinks={tagLinks} />
       ))}
 
       {/* ── CTA ──────────────────────────────────────────────── */}

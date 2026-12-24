@@ -4,7 +4,7 @@ import { SITE_URL, SITE_NAME, COMPANY, OPEN_GRAPH_BASE } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: `${SITE_NAME} – rzeczoznawca majątkowy Grójec`,
-  description: `${COMPANY.name} z Grójca: operaty szacunkowe nieruchomości, wyceny maszyn i firm, kosztorysy szkód. Powiat grójecki i całe Mazowsze.`,
+  description: `${COMPANY.name} z Grójca: operaty szacunkowe nieruchomości, wyceny maszyn i firm, kosztorysy szkód. Działamy w całej Polsce.`,
   keywords:
     "rzeczoznawca majątkowy Grójec, wycena nieruchomości, operat szacunkowy, wycena maszyn, wycena przedsiębiorstwa, rzeczoznawca majątkowy mazowieckie",
   alternates: {

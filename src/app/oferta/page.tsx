@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import OfferContent from "@/components/sections/OfferContent";
 import { SITE_URL, OPEN_GRAPH_BASE } from "@/lib/site";
+import { services, serviceHref } from "@/data/services";
 
 export const metadata: Metadata = {
   title: "Wycena nieruchomości, maszyn i firm – Grójec | TOLEMA",
@@ -18,6 +19,11 @@ export const metadata: Metadata = {
   },
 };
 
+// Etykiety z „Zakresu usług”, które mają już swoją podstronę, stają się linkami (seo.md, punkt 3.2).
+const tagLinks: Record<string, string> = Object.fromEntries(
+  services.flatMap((s) => s.offerTags.map((tag) => [tag, serviceHref(s.slug)]))
+);
+
 export default function OfferPage() {
-  return <OfferContent />;
+  return <OfferContent tagLinks={tagLinks} />;
 }

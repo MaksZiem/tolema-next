@@ -39,4 +39,7 @@ export const COMPANY = {
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=Zdrojowa+13%2C+05-600+Gr%C3%B3jec",
 };
 
+// Obszar działania w danych schema.org: cała Polska (decyzja z 24.12.2026, seo.md, „Uwagi”).
+export const AREA_SERVED = { "@type": "Country", name: "Polska" } as const;
+
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
